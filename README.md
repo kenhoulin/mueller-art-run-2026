@@ -24,7 +24,6 @@ relative paths and work from the filesystem too.
 ```
 index.html          the entire site, self-contained apart from one Google font
 routes/             GPX and Garmin TCX files, linked from the Download section
-photos/             drop artwork photos here — see photos/README.md first
 ```
 
 ## The route files
@@ -45,6 +44,24 @@ from it by following the course to Lake Nessy and routing home over OpenStreetMa
 Distances are measured along the route geometry itself. Elevation comes from the USGS 3DEP
 10-metre dataset.
 
+## Images
+
+**This site hosts no photographs, by design.** Each artwork section instead links out to the
+artist's own gallery and to the [Public Art Archive](https://www.publicartarchive.org/), where
+the official images live.
+
+That is a deliberate choice rather than an omission. A photograph of a public sculpture
+involves two separate copyrights — the photographer's, and the sculptor's in the artwork
+itself. In the United States the freedom of panorama exception (17 U.S.C. § 120) applies only
+to *architecture*; it does **not** cover sculpture, so a photograph of one of these pieces is a
+derivative work of it. At the time of writing there were also no freely licensed photographs of
+any of these five works on Wikimedia Commons.
+
+Linking out avoids the problem entirely and sends readers to the artists' own presentation of
+their work. If you later want images on the page, the clean routes are your own photographs
+from the run, or written permission from the artists — Dixie Friend Gay's contact details are
+at [dixiefriendgay.com](https://www.dixiefriendgay.com/).
+
 ## Editing the content
 
 The page is plain HTML and CSS — edit `index.html` directly. The route map is an inline SVG
@@ -54,6 +71,5 @@ and are toggled by the small script at the foot of the file.
 ## Credits and rights
 
 Artwork research is sourced inline, section by section. All artworks remain the copyright of
-their artists — **read `photos/README.md` before adding any photographs.** Map geometry is
-derived from OpenStreetMap, © OpenStreetMap contributors, available under the Open Database
-License.
+their artists. Map geometry is derived from OpenStreetMap, © OpenStreetMap contributors,
+available under the Open Database License.
